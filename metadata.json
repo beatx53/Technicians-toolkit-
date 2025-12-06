@@ -1,0 +1,8 @@
+{
+  "name": "Technician Toolkit",
+  "description": "A comprehensive automotive technician toolkit featuring AI-powered diagnostics, tool identification, and career tracking. Designed for AETI students and professionals.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
